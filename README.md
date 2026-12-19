@@ -1,4 +1,4 @@
-<p align="center"><img src="screenshots/hush.png" width="820" alt="Hush playing one song on four speakers"></p>
+<p align="center"><img src="screenshots/mac-hero.png" width="860" alt="Hush on a Mac, playing one song on four speakers"></p>
 
 # Hush
 
@@ -33,8 +33,15 @@ Free to download. No account. Every new install gets **3 free days of Pro**, no 
 <img src="screenshots/mac-broadcast.png" width="410" alt="Broadcast to the speakers you choose">
 </p>
 <p align="center">
+<img src="screenshots/mac-sets.png" width="410" alt="Speaker sets and the sleep timer">
 <img src="screenshots/mac-pause.png" width="410" alt="Auto-pause for calls">
+</p>
+
+**On Windows and Linux** it looks the same:
+
+<p align="center">
 <img src="screenshots/windows.png" width="410" alt="Hush on Windows">
+<img src="screenshots/linux.png" width="410" alt="Hush on Linux">
 </p>
 
 ## Set it up
