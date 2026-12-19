@@ -6,6 +6,19 @@
 
 For **Mac, Windows and Linux**. Website: **[hush-audio.vercel.app](https://hush-audio.vercel.app)**
 
+## How it works, in half a minute
+
+<p align="center"><img src="screenshots/how-it-works.gif" width="860" alt="An animation: a computer normally plays on one speaker. With Hush you tick rooms and they all join in, from any app, with a Talk button, auto-pause for calls and a Bedtime set with a sleep timer."></p>
+
+1. **Normally, one speaker at a time.** A computer plays in one place: its own speaker, or your headphones.
+2. **Tick the rooms, they all join in.** Headphones, Bluetooth and the Wi-Fi speakers around the house play together, in time.
+3. **Any app, not only music.** A browser tab, a podcast or everything on the computer, each app at its own volume.
+4. **Talk to the whole house.** Press Talk and your voice comes out of the rooms you choose.
+5. **A call starts, the music pauses itself.** It carries on when the call ends.
+6. **Bedtime in one click.** Save rooms as a set, with a sleep timer.
+
+The same film plays on the [website](https://hush-audio.vercel.app/#how), where you can step through it.
+
 ## Download
 
 | | Download | Needs |
@@ -54,7 +67,10 @@ Free to download. No account. Every new install gets **3 free days of Pro**, no 
 
 ### Windows
 1. Open `Hush-Windows-Setup.exe`. No administrator password is needed.
-2. A blue box may say **"Windows protected your PC"**. Choose **More info**, then **Run anyway**. Windows shows this for every new app whose maker hasn't bought a signing certificate yet. It says nothing about what is inside the file.
+2. **Windows will warn you. That is expected.** Windows warns about every new app until many people have installed it, and Hush is new. Nothing is wrong with the file.
+   - **In your browser:** if it says the file "isn't commonly downloaded", choose **Keep**. In Edge: the three dots next to the file, **Keep**, then **Show more** and **Keep anyway**.
+   - **When you open it:** a blue box says **"Windows protected your PC"**. Choose **More info**, then **Run anyway**. You only do this once.
+   - To be sure you have the real file, compare it with [`SHA256SUMS.txt`](https://github.com/aaroneliason/hush/releases/latest/download/SHA256SUMS.txt). The [website](https://hush-audio.vercel.app/#windows-warning) has pictures of both steps.
 3. Hush opens and sits by the clock. Play something, then tick your speakers.
 
 ### Linux
